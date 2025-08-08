@@ -1,0 +1,55 @@
+header {
+  background-color:#D0E3FF;
+  h1 {
+    font-size: 50px;
+
+  }
+  text-align: center;
+  padding: 60PX;
+  
+    
+
+}
+
+  
+
+* {
+  font-family: 'Times New Roman', Times, serif;
+  
+  
+
+}
+p{
+  text-align: left;
+  font-size: xx-large;
+}
+.Countries {
+  background-color: #DE7F1FF;
+  padding: 50px;
+  margin: 20px;
+  border-style: solid;
+  
+}
+.header2 {
+  font-size: 40px;
+  text-align: center;
+}
+footer {
+    
+    background-color: #D0E3FF;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+footer p {
+    margin: 5px 0;
+}
+body{
+  background-color: #F9FCFF;
+}
+.meta {
+  color: grey;
+  font-style: italic;
+}
+
+
